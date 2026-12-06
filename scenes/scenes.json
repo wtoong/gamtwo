@@ -1,0 +1,34 @@
+[
+  {
+    "id": "palace",
+    "title": "궁궐 마당",
+    "src": "scenes/palace.jpg",
+    "thumb": "scenes/palace-thumb.jpg",
+    "w": 1600, "h": 1000,
+    "caption": "조선의 으뜸 궁궐 경복궁을 떠올리며 그린 그림이에요. 큰 전각 앞마당에는 울퉁불퉁한 박석이 깔려 있고, 신하들이 벼슬 순서대로 서던 품계석이 줄지어 있어요."
+  },
+  {
+    "id": "hanok",
+    "title": "한옥 마을과 장독대",
+    "src": "scenes/hanok.jpg",
+    "thumb": "scenes/hanok-thumb.jpg",
+    "w": 1600, "h": 1000,
+    "caption": "기와집, 돌을 박은 흙담, 감나무, 그리고 장독대. 장독대의 옹기에는 간장·된장·고추장을 담가 오래 두고 먹었어요. 옹기는 숨을 쉬는 그릇이라고 해요."
+  },
+  {
+    "id": "chaekgado",
+    "title": "책가도",
+    "src": "scenes/chaekgado.jpg",
+    "thumb": "scenes/chaekgado-thumb.jpg",
+    "w": 1600, "h": 1000,
+    "caption": "조선 후기에 유행한 책가도(책거리)는 책장 칸칸에 책과 붓, 벼루, 도자기, 과일을 그린 그림이에요. 배움을 귀하게 여기는 마음을 담았어요."
+  },
+  {
+    "id": "sipjangsaeng",
+    "title": "십장생",
+    "src": "scenes/sipjangsaeng.jpg",
+    "thumb": "scenes/sipjangsaeng-thumb.jpg",
+    "w": 1600, "h": 1000,
+    "caption": "해, 구름, 산, 물, 바위, 소나무, 학, 거북, 불로초처럼 오래 사는 것들을 모아 그린 십장생도예요. 오래오래 건강하게 살기를 바라는 마음을 담았어요."
+  }
+]
